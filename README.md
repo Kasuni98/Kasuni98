@@ -173,27 +173,18 @@
 
 ---
 
-### 🧪 QA Methodologies & Processes
-* 📋 Manual Testing
-* ⚙️ Functional Testing
-* 🔄 Regression Testing
-* 🧭 Exploratory Testing
-* 💨 Smoke Testing
-* 🩹 Sanity Testing
-* 🖥️ UI Testing
-* 🗄️ Database Testing
-* ✍️ Test Case Design & Execution
-* 🐞 Defect Reporting & Tracking
-* 🏃 Agile / Scrum
+### Skills Overview
 
----
-
-### 🧠 Soft Skills
-* 🔍 Attention to Detail
-* 👥 Team Collaboration
-* 🧩 Analytical Thinking
-* 📑 Documentation & Reporting
-* ⏱️ Working Under Pressure
-* 👑 Leadership
-* 💬 Communication
-* ⏳ Time Management
+| 🧪 QA Methodologies & Processes | 🧠 Soft Skills |
+| :--- | :--- |
+| 📄 Manual Testing | 🔍 Attention to Detail |
+| ⚙️ Functional Testing | 👥 Team Collaboration |
+| 🔄 Regression Testing | 🧩 Analytical Thinking |
+| 🧭 Exploratory Testing | 📄 Documentation & Reporting |
+| 🚀 Smoke Testing | ⏱️ Working Under Pressure |
+| 💊 Sanity Testing | 👑 Leadership |
+| 💻 UI Testing | 💬 Communication |
+| 📱 Database Testing | ⌛ Time Management |
+| ✍️ Test Case Design & Execution | |
+| 🐞 Defect Reporting & Tracking | |
+| 🏃 Agile / Scrum | |
