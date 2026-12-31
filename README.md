@@ -12,22 +12,24 @@
     <td valign="top" width="60%">
       <h2>👩‍💻 About Me</h2>
       <ul>
-       <li>🚀 Passionate about delivering high-quality software through <strong>Manual & Automated Testing</strong></li>
-       <li>🧪 Experienced in <strong>Functional, Regression, Integration & API Testing</strong></li>
-       <li>🤖 Working with <strong>Selenium WebDriver, Playwright & TestNG</strong> for test automation</li>
-       <li>💬 Ask me about <strong>Test Cases, API Testing, Automation, QA Strategies & Defect Management</strong></li>
-       <li>🔭 Currently exploring <strong>AI-powered QA</strong></li>
-        <li>🐞 Fun fact: <em> I enjoy finding bugs almost as much as developers enjoy fixing them! 🐛</em></li>
-        <h3> 🌐 Connect with me: </h3>
-<p align="left">
-  <a href="https://linkedin.com/in/https://linkedin.com/in/kasunin" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>&nbsp;
-  <a href="mailto:kasuninanayakkara777@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank" />
-  </a>
-</p>
+        <li>🚀 Software Quality Assurance Engineer with <strong>1+ year of experience</strong> in manual testing, test automation and AI/LLM testing across web and mobile applications.</li>
+        <li>🧪 Experienced in functional, regression, exploratory, API, end-to-end and database testing.</li>
+        <li>🤖 Working with <strong>Selenium WebDriver, Playwright, Java, TypeScript and TestNG</strong> for test automation.</li>
+        <li>🧠 Experienced in AI-assisted QA workflows, test design and validating AI-generated outputs for accuracy, relevance and consistency.</li>
+        <li>📋 Skilled in test case design and execution, defect tracking, retesting, QA documentation and Agile/Scrum practices.</li>
+        <li>💬 Ask me about test automation, API testing, test design, AI/LLM testing and defect management.</li>
+        <li>🔭 Always learning and exploring ways to improve software quality and testing processes.</li>
+        <li>🐞 Fun fact: <em>I enjoy finding bugs almost as much as developers enjoy fixing them! 🐛</em></li>
       </ul>
+      <h3>🌐 Connect with me:</h3>
+      <p align="left">
+        <a href="https://linkedin.com/in/kasunin" target="_blank">
+          <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+        </a>&nbsp;
+        <a href="mailto:kasuninanayakkara777@gmail.com">
+          <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+        </a>
+      </p>
     </td>
     <td valign="center" width="40%" align="center">
       <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding GIF" />
@@ -48,7 +50,7 @@
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" alt="playwright" width="40" height="40"/>
   </a>
   <a href="https://testng.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="testng" width="40" height="40"/>
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java and TestNG" width="40" height="40"/>
   </a>
   <a href="https://www.postman.com/" target="_blank" rel="noreferrer">
     <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
@@ -60,6 +62,17 @@
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/chrome/chrome-original.svg" alt="chrome-devtools" width="40" height="40"/>
   </a>
 </p>
+
+#### 🧠 AI & LLM Tools
+<p align="left">
+  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek" />
+</p>
+
+**AI-Assisted QA:** AI-assisted test design, test coverage analysis, test data generation, automation script assistance, API test scenario generation and defect analysis.  
+**LLM Testing & Evaluation:** AI-generated output validation, accuracy, relevance, consistency and comparative testing (DeepSeek, Claude and Qwen).
 
 #### 💻 Programming & Scripting Languages
 <p align="left">
@@ -130,8 +143,8 @@
 #### 📌 Bug Tracking & Version Control
 <p align="left">
   <a href="https://clickup.com/" target="_blank" rel="noreferrer">
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v10/icons/clickup.svg" alt="clickup" width="40" height="40"/>
-</a>
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v10/icons/clickup.svg" alt="clickup" width="40" height="40"/>
+  </a>
   <a href="https://jira.atlassian.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jira/jira-original.svg" alt="jira" width="40" height="40"/>
   </a>
@@ -173,18 +186,23 @@
 
 ---
 
-### Skills Overview
+### 📊 Skills Overview
 
-| 🧪 QA Methodologies & Processes | 🧠 Soft Skills |
+| 🧪 QA Methodologies & Processes | 🧠 Core Strengths |
 | :--- | :--- |
-| 📄 Manual Testing | 🔍 Attention to Detail |
-| ⚙️ Functional Testing | 👥 Team Collaboration |
-| 🔄 Regression Testing | 🧩 Analytical Thinking |
-| 🧭 Exploratory Testing | 📄 Documentation & Reporting |
-| 🚀 Smoke Testing | ⏱️ Working Under Pressure |
-| 💊 Sanity Testing | 👑 Leadership |
-| 💻 UI Testing | 💬 Communication |
-| 📱 Database Testing | ⌛ Time Management |
-| ✍️ Test Case Design & Execution | |
-| 🐞 Defect Reporting & Tracking | |
-| 🏃 Agile / Scrum | |
+| Manual & Automation Testing | Attention to Detail |
+| Functional & Non-Functional Testing | Team Collaboration |
+| API & Database Testing | Analytical Thinking |
+| Regression, Retesting & Exploratory Testing | Documentation & Reporting |
+| System, End-to-End & UAT | Working Under Pressure |
+| Smoke, Sanity & UI Testing | Leadership |
+| Responsive, Cross-Browser & Cross-Device Testing | Communication |
+| Test Case Design & Execution | Time Management |
+| Defect Reporting & Tracking | |
+| Agile / Scrum | |
+
+---
+
+<p align="center">
+  <i>Always learning, testing, and building better software. 🚀</i>
+</p>
