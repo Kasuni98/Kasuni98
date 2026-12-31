@@ -12,31 +12,37 @@
 ---
 
 <table>
-  <tr>
-    <td valign="top" width="65%">
-      <h2>👩‍💻 About Me</h2>
-      <ul>
-        <li>🚀 Software Quality Assurance Engineer with <strong>1+ year of experience</strong> in manual testing, test automation and AI/LLM testing across web and mobile applications.</li>
-        <li>🧪 Experienced in functional, regression, exploratory, API, end-to-end and database testing.</li>
-        <li>🤖 Working with <strong>Selenium WebDriver, Playwright, Java, TypeScript and TestNG</strong> for test automation.</li>
-        <li>🧠 Experienced in AI-assisted QA workflows, test design and validating AI-generated outputs for accuracy, relevance and consistency.</li>
-        <li>📋 Skilled in test case design and execution, defect tracking, retesting, QA documentation and Agile/Scrum practices.</li>
-        <li>🔭 Always learning and exploring ways to improve software quality and testing processes.</li>
-        <li>🐞 Fun fact: <em>I enjoy finding bugs almost as much as developers enjoy fixing them!</em></li>
-      </ul>
+<tr>
+<td width="65%" valign="top">
 
-      <h3>🌐 Connect with me</h3>
-      <a href="https://linkedin.com/in/kasunin">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-      </a>
-      <a href="mailto:kasuninanayakkara777@gmail.com">
-        <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-      </a>
-    </td>
-    <td valign="middle" width="35%" align="center">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding GIF"/>
-    </td>
-  </tr>
+<h2>👩‍💻 About Me</h2>
+
+<ul>
+<li>🚀 Software Quality Assurance Engineer with <strong>1+ year of experience</strong> in manual testing, test automation and AI/LLM testing across web and mobile applications.</li>
+<li>🧪 Experienced in functional, regression, exploratory, API, end-to-end and database testing.</li>
+<li>🤖 Working with <strong>Selenium WebDriver, Playwright, Java, TypeScript and TestNG</strong> for test automation.</li>
+<li>🧠 Experienced in AI-assisted QA workflows, test design and validating AI-generated outputs for accuracy, relevance and consistency.</li>
+<li>📋 Skilled in test case design and execution, defect tracking, retesting, QA documentation and Agile/Scrum practices.</li>
+<li>🔭 Always learning and exploring ways to improve software quality and testing processes.</li>
+<li>🐞 Fun fact: <em>I enjoy finding bugs almost as much as developers enjoy fixing them!</em></li>
+</ul>
+
+<h3>🌐 Connect with me</h3>
+
+<a href="https://linkedin.com/in/kasunin">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:kasuninanayakkara777@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
+
+</td>
+<td width="35%" valign="middle" align="center">
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding GIF"/>
+
+</td>
+</tr>
 </table>
 
 ---
