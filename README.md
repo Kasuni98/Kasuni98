@@ -33,7 +33,8 @@
       </p>
     </td>
     <td valign="center" width="40%" align="center">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding GIF" />
+      <img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/Developer.gif"
+     width="100%" alt="Coding GIF" />
     </td>
   </tr>
 </table>
