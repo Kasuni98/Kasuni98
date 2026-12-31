@@ -18,7 +18,7 @@
 <h2>👩‍💻 About Me</h2>
 
 <ul>
-<li>🚀 Software Quality Assurance Engineer with <strong>1+ year of experience</strong> in manual testing, test automation and AI/LLM testing across web and mobile applications.</li>
+<li>🚀 Software Quality Assurance Engineer with <strong>1+ year of experience</strong> in <strong>manual testing, test automation and AI/LLM testing</strong> across web and mobile applications.</li>
 <li>🧪 Experienced in functional, regression, exploratory, API, end-to-end and database testing.</li>
 <li>🤖 Working with <strong>Selenium WebDriver, Playwright, Java, TypeScript and TestNG</strong> for test automation.</li>
 <li>🧠 Experienced in AI-assisted QA workflows, test design and validating AI-generated outputs for accuracy, relevance and consistency.</li>
