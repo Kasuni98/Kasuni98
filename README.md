@@ -1,9 +1,13 @@
 
-# Hey there! 👋 I'm Kasuni Nanayakkara
+<div align="center">
 
-### Passionate About Quality, Driven by Curiosity, and Committed to Building Better Software 🔍
+<h1>Hey there! 👋 I'm Kasuni Nanayakkara</h1>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Kasuni98&label=Profile%20views&color=0e75b6&style=flat)
+<h3>Passionate About Quality, Driven by Curiosity, and Committed to Building Better Software 🔍</h3>
+
+<img src="https://komarev.com/ghpvc/?username=Kasuni98&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
+
+</div>
 
 ---
 
@@ -22,7 +26,9 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kasunin)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kasuninanayakkara777@gmail.com)
 
-![Coding GIF](https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/Developer.gif)
+<div align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400" alt="Coding GIF" />
+</div>
 
 ---
 
@@ -125,6 +131,6 @@
 
 ---
 
-<p align="center">
+<div align="center">
   <i>Always learning, testing, and building better software. 🚀</i>
-</p>
+</div>
