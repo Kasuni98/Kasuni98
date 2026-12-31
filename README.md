@@ -200,6 +200,7 @@
 | Test Case Design & Execution | Time Management |
 | Defect Reporting & Tracking | |
 | Agile / Scrum | |
+| AI/LLM Testing & Evaluation | |
 
 ---
 
